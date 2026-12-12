@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">تاربو بلاير</string>
+    <string name="open_file">فتح ملف</string>
+    <string name="open_link">فتح رابط</string>
+    <string name="link_hint">https://example.com/video.mp4</string>
+    <string name="link_invalid">الرابط يجب أن يبدأ بـ http أو https</string>
+    <string name="play">تشغيل</string>
+    <string name="cancel">إلغاء</string>
+    <string name="permission_needed">نحتاج إذن الوصول إلى الفيديوهات لعرضها هنا</string>
+    <string name="grant_permission">منح الإذن</string>
+    <string name="no_videos">لا توجد فيديوهات على الجهاز</string>
+    <string name="video_meta">%1$s • %2$s</string>
+
+    <string name="cd_back">رجوع</string>
+    <string name="cd_turbo">صوت تاربو</string>
+    <string name="cd_aspect">حجم العرض</string>
+    <string name="cd_rotate">تدوير الشاشة</string>
+    <string name="cd_lock">قفل الشاشة</string>
+    <string name="cd_unlock">فتح القفل</string>
+
+    <string name="turbo_on">⚡ التاربو: مفعّل</string>
+    <string name="turbo_off">التاربو: متوقف</string>
+    <string name="turbo_unavailable">التاربو غير مدعوم على هذا الجهاز</string>
+    <string name="hud_volume">🔊 %1$d%%</string>
+    <string name="hud_turbo">⚡ %1$d%%</string>
+    <string name="hud_brightness">☀ %1$d%%</string>
+    <string name="hud_zoom">🔍 %1$d%%</string>
+    <string name="hud_rewind">⏪ %1$d ث</string>
+    <string name="hud_forward">%1$d ث ⏩</string>
+    <string name="hud_fast">⏩ ×2</string>
+    <string name="aspect_fit">ملاءمة الشاشة</string>
+    <string name="aspect_crop">ملء الشاشة بالقص</string>
+    <string name="aspect_stretch">تمديد</string>
+    <string name="locked">الشاشة مقفلة</string>
+    <string name="unlocked">تم فتح القفل</string>
+    <string name="playback_error">تعذر تشغيل هذا الفيديو</string>
+</resources>
