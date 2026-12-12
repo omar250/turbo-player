@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="turbo_orange">#FF9800</color>
+    <color name="hud_background">#B3000000</color>
+    <color name="top_bar_start">#99000000</color>
+    <color name="top_bar_end">#00000000</color>
+</resources>
